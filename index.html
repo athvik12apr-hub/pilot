@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vaani - talk to your computer</title>
+<meta name="description" content="Vaani is a small Windows app that looks at your screen and does what you say. Press one key, speak, and it clicks and types for you.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%23111'/><rect x='9' y='12' width='2.5' height='8' rx='1.2' fill='%23fff'/><rect x='14.75' y='8' width='2.5' height='16' rx='1.2' fill='%23fff'/><rect x='20.5' y='13' width='2.5' height='6' rx='1.2' fill='%23fff'/></svg>">
+</head>
+<body>
+
+<header>
+  <a class="brand" href="#top">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="9" y="12" width="2.5" height="8" rx="1.2"/><rect x="14.75" y="8" width="2.5" height="16" rx="1.2"/><rect x="20.5" y="13" width="2.5" height="6" rx="1.2"/></svg>
+    <span>Vaani</span>
+  </a>
+  <a class="nav-dl" href="#download">Download</a>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <p class="eyebrow">Windows 10 / 11 &nbsp;·&nbsp; free</p>
+    <h1>Talk to your computer.<br>It does the thing.</h1>
+    <p class="lede">
+      Press one key and say what you want. Vaani looks at your screen, works out the
+      next step, clicks or types it, and says out loud what it just did.
+    </p>
+
+    <div class="keys" aria-label="Shortcut">
+      <kbd>Ctrl</kbd><span>+</span><kbd>Alt</kbd><span>+</span><kbd>Space</kbd>
+      <em>then speak</em>
+    </div>
+
+    <a class="button" id="download" href="vaani-windows.zip" download>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3zM11.6 4.2 21 3v8.5h-9.4zM3 12.6h7.5v7.1L3 18.6zM11.6 12.6H21V21l-9.4-1.3z"/></svg>
+      Download for Windows
+    </a>
+    <p class="fineprint">Free. No account. You need a free Google API key, about two minutes to get.</p>
+  </section>
+
+  <section>
+    <p class="eyebrow">What it does</p>
+    <p class="big">
+      You hold nothing and you touch nothing. You say "open notepad and type hello",
+      or "search this on Chrome", or "what is on my screen" - and it happens, with a
+      voice telling you what it is doing as it goes.
+    </p>
+    <p>
+      It works the way the big screen-controlling assistants work: it takes a picture
+      of your screen, sends it to a vision model with your request, gets back one
+      action, does that action, and looks again. The difference is that Vaani is
+      built to be driven and followed entirely by voice.
+    </p>
+  </section>
+
+  <section>
+    <p class="eyebrow">How it works</p>
+    <ol class="steps">
+      <li>
+        <span class="num">01</span>
+        <div>
+          <h3>You press one key and speak</h3>
+          <p>No window to find, no button to click. The key works from anywhere in Windows.</p>
+        </div>
+      </li>
+      <li>
+        <span class="num">02</span>
+        <div>
+          <h3>It takes a picture of your screen</h3>
+          <p>That picture and your sentence go to a vision model, which answers with a single next action.</p>
+        </div>
+      </li>
+      <li>
+        <span class="num">03</span>
+        <div>
+          <h3>It says what it is about to do, then does it</h3>
+          <p>"Clicking the search box." Then it clicks. Everything is spoken before it happens, never after.</p>
+        </div>
+      </li>
+      <li>
+        <span class="num">04</span>
+        <div>
+          <h3>It looks again and repeats</h3>
+          <p>Until the job is done, or it runs out of steps, or you say stop.</p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="grid">
+    <div>
+      <p class="eyebrow">What it can do</p>
+      <ul class="ticks">
+        <li>Open apps and websites by name</li>
+        <li>Click, type, scroll, press keys</li>
+        <li>Read your screen out loud</li>
+        <li>Chain a few steps together</li>
+        <li>Ask before it deletes, sends or buys anything</li>
+        <li>Stop the instant you say "stop"</li>
+      </ul>
+    </div>
+    <div>
+      <p class="eyebrow">What it cannot do</p>
+      <ul class="crosses">
+        <li>Be fast - about 3 to 8 seconds per action</li>
+        <li>Handle long jobs without getting lost</li>
+        <li>Click Windows admin permission boxes</li>
+        <li>Watch video or animation</li>
+        <li>Type your passwords or card numbers</li>
+        <li>Make sense of a very crowded screen</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <p class="eyebrow">What you need</p>
+    <ul class="reqs">
+      <li><strong>Windows 10 or 11</strong> on a normal laptop. No graphics card needed, 8 GB of memory is plenty.</li>
+      <li><strong>A free Google API key</strong> from aistudio.google.com. No card, no billing, about 500 requests a day.</li>
+      <li><strong>Internet.</strong> The screenshot goes to Google each step. That is how it decides.</li>
+      <li><strong>Nothing else.</strong> Python is installed for you by the launcher.</li>
+    </ul>
+  </section>
+
+  <section class="cta">
+    <h2>One double-click and it is running.</h2>
+    <p>The launcher sets up its own Python, installs what it needs, and starts. First run takes a few minutes.</p>
+    <a class="button" href="vaani-windows.zip" download>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3zM11.6 4.2 21 3v8.5h-9.4zM3 12.6h7.5v7.1L3 18.6zM11.6 12.6H21V21l-9.4-1.3z"/></svg>
+      Download for Windows
+    </a>
+    <p class="fineprint">Unzip it first, then double-click <code>start.bat</code>.</p>
+  </section>
+
+</main>
+
+<footer>
+  <p>Vaani is a small project, not a company. It runs on your PC and talks to Google's Gemini API. Screenshots of your screen are sent there each step, so keep your bank closed while it runs.</p>
+  <p class="muted">Built by Athvik.</p>
+</footer>
+
+</body>
+</html>
